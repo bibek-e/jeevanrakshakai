@@ -1,0 +1,20 @@
+{
+  "id": "/",
+  "name": "JeevanRakshak AI",
+  "short_name": "JeevanRakshak",
+  "description": "Nepal Emergency Rescue Coordination Platform",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#020617",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
